@@ -5,7 +5,7 @@
 
 Sprint 0:
 
--Se realizaron las correcciones que nos dio la tutora.
+-Se realizaron las correcciones que nos dio la tutora.#
 -Se realizo un control del sprint 0 y se cerro con exito.
 -El portfolio de wordpress ([https://www.mountaincode.com.ar/](Mountaincode.com.ar) se realizo en el Sprint 0. Casi finalizado. El control del mismo se paso al Sprint 2, segun entendimos de los preofesores.
 
