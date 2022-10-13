@@ -1,0 +1,1 @@
+[Cierre del sprint 0 e inicio del sprint 1](https://github.com/MatiCrz/Proyecto-Integrador-2da-Etapa/blob/main/Presentaci%C3%B3n%20Reuni%C3%B3n%2012%20de%20octubre%20de%202022.pdf)
