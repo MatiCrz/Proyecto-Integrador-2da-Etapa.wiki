@@ -6,4 +6,4 @@
 
  En base a las respuestas del foro aclaramos dudas que estamos trabajando en este momento.
 
-Se crearon 4 Issues como pilares de la estrutura para la página web, así organizamos las historias de usuarios, para tener un parcial orden. Luego se eliminará esta metodología.
+ Se crearon 4 Issues como pilares de la estrutura para la página web, así organizamos las historias de usuarios, para tener un parcial orden. Luego se eliminará esta metodología.
