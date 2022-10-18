@@ -1,4 +1,4 @@
-En esta reunion se debatieron los siguientes puntos:
+#### En esta reunion se debatieron los siguientes puntos:
 
 * Hubo un replanteo de las funciones y los roles de cada integrante del grupo para una mayor organización y optimizacion del tiempo.
 * Debatimos sobre los puntos que quedaron sin concluir en el Sprint 1 para ser completados en el Sprint 2.
